@@ -1,0 +1,49 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0px;
+padding: 0px;
+    
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+.logo{
+    
+   display:flex;
+   font-family:'Times New Roman', Times, serif;
+   font-weight: 500px;
+}
+li{
+    display:flex;
+    gap:10px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+ul li a:hover{
+    color: chartreuse;
+    text-decoration: none;
+
+}
+ul{
+    display:flex;
+    gap:10px;
+    text-decoration: none;
+    margin-right: 50px;
+}
+.hero{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 50px;
+}
+.button{
+    size: 10px;
+    padding-right: 50px;
+}
+section{
+    background-image: url("../img/bag.jpeg");
+    background-repeat: no-repeat;
+    background-size: 300px 300px;
+    background-position: 800px;
+}
